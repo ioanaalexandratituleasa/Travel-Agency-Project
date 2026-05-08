@@ -1,0 +1,1001 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\repositories\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\repositories\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\services\\destinationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\services\\destinationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\services\\iservices\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\services\\iservices\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\services\\iservices\\idestinationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\services\\iservices\\idestinationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\services\\iservices\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\services\\iservices\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\services\\iservices\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\services\\iservices\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\repositories\\destinationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\repositories\\destinationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\repositories\\irepositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\repositories\\irepositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\repositories\\irepositories\\idestinationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\repositories\\irepositories\\idestinationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\repositories\\irepositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\repositories\\irepositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\repositories\\irepositories\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\repositories\\irepositories\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\models\\destination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\models\\destination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\models\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\models\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\migrations\\20260329150608_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\migrations\\20260329150608_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\controllers\\wishlistscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\controllers\\wishlistscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\controllers\\q_acontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\controllers\\q_acontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\controllers\\destinationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\controllers\\destinationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\users\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\users\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\users\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\users\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\destinations\\santorini.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\destinations\\santorini.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\destinations\\london.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\destinations\\london.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\destinations\\paris.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\destinations\\paris.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\destinations\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\destinations\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\destinations\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\destinations\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\destinations\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\destinations\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\destinations\\catalog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\destinations\\catalog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\bookings\\mypurchases.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\bookings\\mypurchases.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\bookings\\mycart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\bookings\\mycart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\bookings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\bookings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\bookings\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\bookings\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\bookings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\bookings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\models\\wishlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\models\\wishlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\models\\q_a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\models\\q_a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TravelAgencyDB/True/SqlTable/dbo.Destinations.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TravelAgencyDB/True/SqlTable/dbo.Categories.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|c:\\users\\alexa\\documents\\an3 sem2\\wad\\travel agency- backend\\travel agency- backend\\travel agency backend\\travel agency backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B1D73739-F3EC-7187-DFBC-E64E77413F67}|Travel Agency backend\\Travel Agency backend.csproj|solutionrelative:travel agency backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Travel Agency backend\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Travel Agency backend\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAANIFAAAAAAAAAAAAAPIEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-31T07:46:31.639Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Services\\BookingService.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\BookingService.cs",
+              "RelativeToolTip": "Travel Agency backend\\Services\\BookingService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T14:11:47.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DestinationService.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\DestinationService.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Services\\DestinationService.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\DestinationService.cs",
+              "RelativeToolTip": "Travel Agency backend\\Services\\DestinationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T18:02:51.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\UserService.cs",
+              "RelativeToolTip": "Travel Agency backend\\Services\\UserService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T11:07:38.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDestinationService.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\IServices\\IDestinationService.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Services\\IServices\\IDestinationService.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\IServices\\IDestinationService.cs",
+              "RelativeToolTip": "Travel Agency backend\\Services\\IServices\\IDestinationService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T18:01:36.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\IServices\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Services\\IServices\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\IServices\\ICategoryService.cs",
+              "RelativeToolTip": "Travel Agency backend\\Services\\IServices\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T18:32:54.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IBookingService.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\IServices\\IBookingService.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Services\\IServices\\IBookingService.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\IServices\\IBookingService.cs",
+              "RelativeToolTip": "Travel Agency backend\\Services\\IServices\\IBookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T14:11:02.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Controllers\\BookingsController.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "Travel Agency backend\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAwwJoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T07:41:53.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\BookingRepository.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Repositories\\BookingRepository.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\BookingRepository.cs",
+              "RelativeToolTip": "Travel Agency backend\\Repositories\\BookingRepository.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAswBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T14:08:22.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Travel Agency backend\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T18:34:29.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\IServices\\IUserService.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Services\\IServices\\IUserService.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Services\\IServices\\IUserService.cs",
+              "RelativeToolTip": "Travel Agency backend\\Services\\IServices\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T11:07:14.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Travel Agency backend\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T11:05:58.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DestinationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\DestinationRepository.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Repositories\\DestinationRepository.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\DestinationRepository.cs",
+              "RelativeToolTip": "Travel Agency backend\\Repositories\\DestinationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:53:38.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Repositories\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "Travel Agency backend\\Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T18:31:40.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\IRepositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Repositories\\IRepositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\IRepositories\\IUserRepository.cs",
+              "RelativeToolTip": "Travel Agency backend\\Repositories\\IRepositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T11:05:21.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IDestinationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\IRepositories\\IDestinationRepository.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Repositories\\IRepositories\\IDestinationRepository.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\IRepositories\\IDestinationRepository.cs",
+              "RelativeToolTip": "Travel Agency backend\\Repositories\\IRepositories\\IDestinationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:51:25.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\IRepositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Repositories\\IRepositories\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\IRepositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "Travel Agency backend\\Repositories\\IRepositories\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T18:30:19.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IBookingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\IRepositories\\IBookingRepository.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Repositories\\IRepositories\\IBookingRepository.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Repositories\\IRepositories\\IBookingRepository.cs",
+              "RelativeToolTip": "Travel Agency backend\\Repositories\\IRepositories\\IBookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T14:04:23.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\Payment.cs",
+              "RelativeToolTip": "Travel Agency backend\\Models\\Payment.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T19:32:40.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Image.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\Image.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Models\\Image.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\Image.cs",
+              "RelativeToolTip": "Travel Agency backend\\Models\\Image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T05:56:24.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Travel Agency backend\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T05:56:23.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Destination.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\Destination.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Models\\Destination.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\Destination.cs",
+              "RelativeToolTip": "Travel Agency backend\\Models\\Destination.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowBEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T15:32:19.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Categories.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\Categories.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Models\\Categories.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\Categories.cs",
+              "RelativeToolTip": "Travel Agency backend\\Models\\Categories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T15:31:59.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\Booking.cs",
+              "RelativeToolTip": "Travel Agency backend\\Models\\Booking.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T05:56:05.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260329150608_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Migrations\\20260329150608_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Migrations\\20260329150608_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Migrations\\20260329150608_InitialCreate.cs",
+              "RelativeToolTip": "Travel Agency backend\\Migrations\\20260329150608_InitialCreate.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T15:06:08.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Travel Agency backend\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAHEBAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T15:48:41.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "WishlistsController.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\WishlistsController.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Controllers\\WishlistsController.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\WishlistsController.cs",
+              "RelativeToolTip": "Travel Agency backend\\Controllers\\WishlistsController.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAAAFoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T07:45:52.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Travel Agency backend\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAqwJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T19:49:39.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Q_AController.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\Q_AController.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Controllers\\Q_AController.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\Q_AController.cs",
+              "RelativeToolTip": "Travel Agency backend\\Controllers\\Q_AController.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAAAFoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T07:44:35.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Controllers\\PaymentsController.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "Travel Agency backend\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T07:43:39.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ImagesController.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\ImagesController.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Controllers\\ImagesController.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\ImagesController.cs",
+              "RelativeToolTip": "Travel Agency backend\\Controllers\\ImagesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T07:42:48.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Travel Agency backend\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T08:29:29.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DestinationsController.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\DestinationsController.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Controllers\\DestinationsController.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\DestinationsController.cs",
+              "RelativeToolTip": "Travel Agency backend\\Controllers\\DestinationsController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAcwGsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T20:26:53.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Travel Agency backend\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T15:21:23.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SignUp.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Users\\SignUp.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Users\\SignUp.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Users\\SignUp.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Users\\SignUp.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAACMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-26T07:34:19.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LogIn.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Users\\LogIn.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Users\\LogIn.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Users\\LogIn.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Users\\LogIn.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-26T07:34:06.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T15:27:43.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T15:18:00.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Santorini.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Destinations\\Santorini.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Destinations\\Santorini.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Destinations\\Santorini.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Destinations\\Santorini.cshtml",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAAAPoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-23T13:00:14.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "London.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Destinations\\London.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Destinations\\London.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Destinations\\London.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Destinations\\London.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T07:23:50.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Paris.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Destinations\\Paris.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Destinations\\Paris.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Destinations\\Paris.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Destinations\\Paris.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAIwP8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T11:32:12.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Destinations\\Index.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Destinations\\Index.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Destinations\\Index.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Destinations\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-26T05:51:38.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Destinations\\Details.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Destinations\\Details.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Destinations\\Details.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Destinations\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T10:53:29.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Destinations\\Create.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Destinations\\Create.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Destinations\\Create.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Destinations\\Create.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-31T08:11:24.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Catalog.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Destinations\\Catalog.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Destinations\\Catalog.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Destinations\\Catalog.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Destinations\\Catalog.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-26T07:05:22.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "MyPurchases.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Bookings\\MyPurchases.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Bookings\\MyPurchases.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Bookings\\MyPurchases.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Bookings\\MyPurchases.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-27T10:22:13.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "MyCart.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Bookings\\MyCart.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Bookings\\MyCart.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Bookings\\MyCart.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Bookings\\MyCart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T07:22:59.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Bookings\\Index.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Bookings\\Index.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Bookings\\Index.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Bookings\\Index.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAADUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T10:48:14.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Bookings\\Create.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Bookings\\Create.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Bookings\\Create.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Bookings\\Create.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-24T12:34:02.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Bookings\\Details.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Bookings\\Details.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Bookings\\Details.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Bookings\\Details.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-26T07:31:45.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Wishlist.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\Wishlist.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Models\\Wishlist.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\Wishlist.cs",
+              "RelativeToolTip": "Travel Agency backend\\Models\\Wishlist.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T05:56:51.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\User.cs",
+              "RelativeToolTip": "Travel Agency backend\\Models\\User.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA4wBEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T19:33:46.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Q_A.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\Q_A.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Models\\Q_A.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Models\\Q_A.cs",
+              "RelativeToolTip": "Travel Agency backend\\Models\\Q_A.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T05:56:38.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-31T07:54:05.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Program.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Program.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Program.cs",
+              "RelativeToolTip": "Travel Agency backend\\Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAIwEAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T14:56:27.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Travel Agency backend\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T15:17:21.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Travel Agency backend\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Travel Agency backend\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T19:32:16.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "dbo.Destinations.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TravelAgencyDB/True/SqlTable/dbo.Destinations.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TravelAgencyDB/True/SqlTable/dbo.Destinations.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-31T07:22:53.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "dbo.Categories.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TravelAgencyDB/True/SqlTable/dbo.Categories.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TravelAgencyDB/True/SqlTable/dbo.Categories.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-31T07:22:43.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\appsettings.json",
+              "RelativeDocumentMoniker": "Travel Agency backend\\appsettings.json",
+              "ToolTip": "C:\\Users\\alexa\\Documents\\AN3 SEM2\\WAD\\Travel Agency- backend\\Travel Agency- backend\\Travel Agency backend\\Travel Agency backend\\appsettings.json",
+              "RelativeToolTip": "Travel Agency backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-30T19:32:58.019Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

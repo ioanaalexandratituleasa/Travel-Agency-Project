@@ -1,0 +1,60 @@
+﻿@model IEnumerable<Travel_Agency_backend.Models.Destination>
+
+<section class="hero-container">
+    <div class="hero-content">
+        <h1>The world is too big to stay in one place</h1>
+    </div>
+</section>
+
+<section class="search-section">
+    <div class="search-container">
+        <h2>Search for your next adventure</h2>
+
+        <form asp-controller="Destinations" asp-action="Explore" method="get">
+            <div class="search-bar-unified">
+                <div class="input-item">
+                    <span class="icon"></span>
+                    <input type="text" name="search" placeholder="Where are you going?">
+                </div>
+
+                <button type="submit" class="search-button">Explore Now</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+<section class="recommandations-section">
+    <div class="container">
+        <h2 class="section-title">Our Recommendations</h2>
+        
+        <div class="recommandations-grid">
+            @foreach (var item in Model)
+            {
+                <div class="dest-card">
+       
+                    <div class="card-image" style="background-image: url('@item.ThumbnailImage');">
+                        <div class="card-overlay">
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        @* Titlul real (ex: Paris, Santorini) *@
+                        <h3>@item.Title</h3>
+                        <p>@item.Description</p>
+                        
+                        @* ACUM @item.ID este recunoscut pentru că suntem în interiorul @foreach *@
+                        <a asp-controller="Destinations"
+                               asp-action="Details"
+                               asp-route-id="@item.Id"
+                               class="btn-see-more">
+                            See Details
+                        </a>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+   
+
+    

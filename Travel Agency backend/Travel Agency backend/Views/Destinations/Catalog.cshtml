@@ -1,0 +1,36 @@
+﻿@model IEnumerable<Travel_Agency_backend.Models.Destination>
+
+@{
+    ViewData["Title"] = "Destination Catalog";
+}
+
+<div class="container mt-5">
+    <h1 class="section-title text-center mb-5">Discover the world</h1>
+
+    <div class="row g-4">
+       
+        @foreach (var item in Model.Where(d => !string.IsNullOrEmpty(d.DestPath)))
+        {
+            <div class="col-md-4 col-sm-6">
+                <div class="dest-card h-100">
+                    <div class="card-image" style="background-image: url('@item.ThumbnailImage');">
+                       
+                    </div>
+
+                    <div class="card-info">
+                        <h3>@item.Title</h3>
+                        <p class="text-muted mb-2"><i class="bi bi-geo-alt"></i> Premium Destination</p>
+                        
+                        <p>@(item.Description?.Length > 100 ? item.Description.Substring(0, 100) + "..." : item.Description)</p>
+                        
+                        <div class="mt-auto">
+                            <a href="@Url.Action("Details", "Destinations", new { id = item.Id })" class="btn-see-more w-100 text-center">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

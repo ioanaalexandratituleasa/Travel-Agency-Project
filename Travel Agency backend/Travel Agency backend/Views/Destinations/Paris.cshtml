@@ -1,0 +1,263 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Paris";
+}
+<form asp-controller="Destinations" asp-action="Explore" method="get">
+    <div class="search-bar-unified">
+        <div class="input-item">
+            <span class="icon"></span>
+            <input type="text" name="search" placeholder="Where are you going?">
+        </div>
+
+        <button type="submit" class="search-button">Explore Now</button>
+    </div>
+</form>
+
+<section class="hero-paris">
+    <div class="hero-overlay">
+        <h1>Discover the Magic of Paris</h1>
+        <p>The City of Light, Art, and Eternal Romance.</p>
+        <button id="explore-button" class="arrow-button">
+            <i class="fa-solid fa-chevron-down"></i>
+        </button>
+    </div>
+</section>
+
+<section id="hidden-santorini-content" class="hidden-content">
+    <div class="content-wrapper">
+        <div class="image-gallery-fade">
+            <img src="/images/Paris2.jpg" alt="Paris View 1">
+            <img src="/images/Paris3.jpg" alt="Paris View 2">
+            <img src="/images/Paris4.jpg" alt="Paris View 3">
+            <img src="/images/Paris5.jpg" alt="Paris View 4">
+        </div>
+        <div class="description-fade">
+            <h3>Timeless Elegance: Your Parisian Story Begins Here</h3>
+            <p>From the golden glow of the Eiffel Tower to the cobblestone charm of Montmartre, Paris is a sensory masterpiece. Walk through centuries of history at the Louvre, indulge in the world's finest pastries at a sidewalk café, or take a sunset stroll along the Seine. Whether you're here for the high-end fashion, the legendary art galleries, or simply the "art de vivre," Paris promises an escape that is both sophisticated and deeply moving. Are you ready to fall in love with the world's most romantic capital?</p>
+        </div>
+    </div>
+</section>
+
+<section class="packages-container">
+    <h2 class="section-title">Exclusive Paris Packages</h2>
+    
+    <div class="packages-grid">
+        <div class="package-card">
+            <div class="package-image">
+                <img src="/images/Paris7.jpg" alt="Luxury Stay">
+                <div class="package-tag">Top Rated</div>
+            </div>
+            <div class="package-info">
+                <h3>Champs-Élysées Royal Stay</h3>
+                <p>Nights in a 5-star hotel with a balcony view of the Arc de Triomphe.</p>
+                <div class="package-footer">
+                    <span class="price"><strong>€1150</strong></span>
+                    <a asp-controller="Destinations"
+                           asp-action="Details"
+                           asp-route-id="25"
+                           class="see-more-btn">
+                        Details
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="package-card">
+            <div class="package-image">
+                <img src="/images/Paris8.jpg" alt="Wine Tour">
+            </div>
+            <div class="package-info">
+                <h3>Gastronomy & Eiffel Glow</h3>
+                <p>Gourmet dinner at Le Jules Verne followed by a private night tour.</p>
+                <div class="package-footer">
+                    <span class="price"> <strong>€420</strong></span>
+                    <a asp-controller="Destinations"
+                           asp-action="Details"
+                           asp-route-id="26"
+                           class="see-more-btn">
+                        Details
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="packages-section">
+    <h2 class="section-title">More Adventures in Paris</h2>
+    
+    <div class="carousel-container">
+        <button class="nav-btn prev-btn" id="prevBtn" style="display: none;">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="packages-wrapper" id="packagesWrapper">
+            <div class="package-card">
+                <div class="package-image"><img src="/images/Paris9.jpg"></div>
+                <div class="package-info">
+                    <h3>Louvre Masterpieces</h3>
+                    <p>Catamaran cruise to the Hot Springs and Red Beach.</p>
+                    <div class="package-footer">
+                        <span>€65</span>
+                        <a asp-controller="Destinations"
+                               asp-action="Details"
+                               asp-route-id="27"
+                               class="see-more-btn">
+                            Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <div class="package-image"><img src="/images/ParisVersaille.jpg"></div>
+                <div class="package-info">
+                    <h3>Palace of Versailles</h3>
+                    <p>Full-day tour of the Hall of Mirrors and the Royal Gardens.</p>
+                    <div class="package-footer">
+                        <span>€110</span>
+                        <a asp-controller="Destinations"
+                               asp-action="Details"
+                               asp-route-id="28"
+                               class="see-more-btn">
+                            Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <div class="package-image"><img src="/images/ParisSeine.jpg"></div>
+                <div class="package-info">
+                    <h3>Seine River Jazz Cruise</h3>
+                    <p>Evening boat trip with live jazz and panoramic city views.</p>
+                    <div class="package-footer">
+                        <span>€85</span>
+                        <a asp-controller="Destinations"
+                               asp-action="Details"
+                               asp-route-id="29"
+                               class="see-more-btn">
+                            Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <div class="package-image"><img src="/images/ParisDisney.jpg"></div>
+                <div class="package-info">
+                    <h3>Disneyland Paris</h3>
+                    <p>Magical adventures await! Explore two world-class parks, meet beloved characters, and enjoy thrilling rides. Perfect for everyone.</p>
+                    <div class="package-footer">
+                        <span>€56</span>
+                        <a asp-controller="Destinations"
+                               asp-action="Details"
+                               asp-route-id="30"
+                               class="see-more-btn">
+                            Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        
+    </div>
+</section>
+
+<section class="premium-qa-section">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="qa-header">
+        <span class="gold-tag">Expert Concierge</span>
+        <h2 class="qa-title">Traveler Intelligence</h2>
+        <p class="qa-subtitle">Everything you need to know before your Santorini escape.</p>
+    </div>
+
+    <div class="qa-grid">
+        <div class="qa-list" id="faqList">
+            <div class="qa-card-premium">
+                <div class="qa-icon"><i class="fa-solid fa-star"></i></div>
+                <div class="qa-content">
+                    <h4>What is the best month to visit?</h4>
+                    <p>September offers the perfect balance: the Aegean heat remains, but the summer crowds have dissipated.</p>
+                </div>
+            </div>
+            <div class="qa-card-premium">
+                <div class="qa-icon"><i class="fa-solid fa-wallet"></i></div>
+                <div class="qa-content">
+                    <h4>Are the packages available for solo travelers?</h4>
+                    <p>Absolutely. We curate specific solo-friendly villas in Imerovigli with dedicated concierge support.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="qa-form-container">
+            <div class="glass-form">
+                <h3>Direct Inquiry</h3>
+                <p>Can't find an answer? Ask our experts.</p>
+                <div class="input-luxury-group">
+                    <textarea id="userQuestion" placeholder="Your question..." rows="3"></textarea>
+                    <a href="LogIn-page.html">
+                        <button onclick="addQuestion()" class="btn-glow">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-content">
+        <span class="contact-label">Contact:</span>
+        <a href="mailto:contact@adventure.com" class="footer-link">contact@adventure.com</a>
+        <span class="separator">|</span>
+        <a href="07xx xxx xxx" class="footer-link">07xx xxx xxx</a>
+    </div>
+
+</footer>
+
+<script>
+        document.getElementById('explore-button').addEventListener('click', function() {
+            const hiddenContent = document.getElementById('hidden-santorini-content');
+            this.querySelector('i').classList.toggle('fa-chevron-up'); 
+            this.querySelector('i').classList.toggle('fa-chevron-down');
+
+            hiddenContent.classList.toggle('active');
+
+            if (hiddenContent.classList.contains('active')) {
+                setTimeout(() => {
+                    hiddenContent.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 700);
+            }
+        });
+
+       const wrapper = document.getElementById('packagesWrapper');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const scrollAmount = 350;
+
+    nextBtn.addEventListener('click', () => {
+        wrapper.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+    
+        prevBtn.style.display = 'flex';
+    });
+
+    prevBtn.addEventListener('click', () => {
+        wrapper.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+        setTimeout(() => {
+            if (wrapper.scrollLeft <= 10) {
+                prevBtn.style.display = 'none';
+            }
+        }, 500);
+    });
+</script>

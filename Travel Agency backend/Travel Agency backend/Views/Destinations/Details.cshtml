@@ -1,0 +1,120 @@
+﻿@model Travel_Agency_backend.Models.Destination
+
+@{
+    ViewData["Title"] = Model.Title;
+    string viewName = Model.DestPath?.Trim() ?? "";
+
+    // Logica simplă de login prin ViewBag
+    bool isUserLogged = ViewBag.IsUserLogged ?? false;
+}
+
+@if (!string.IsNullOrEmpty(viewName))
+{
+    <partial name="@viewName" model="Model" />
+}
+else
+{
+    <div class="container-fluid py-5" style="background-color: #1a1c2e; min-height: 100vh; color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+        <div class="container">
+            <nav class="mb-4 d-flex justify-content-between align-items-center">
+                <div class="small">
+                    <a asp-controller="Destinations" asp-action="Catalog" class="text-info text-decoration-none">Destinations</a>
+                    <span class="mx-2 text-white-50">/</span>
+                    <span class="text-white-50">@Model.Title</span>
+                </div>
+                <div class="text-warning small">
+                    <i class="fa-solid fa-star"></i> 4.9 (120 reviews)
+                </div>
+            </nav>
+
+            <div class="row g-5">
+                <div class="col-lg-8">
+                    <div class="position-relative mb-5">
+                        <img src="@Model.ThumbnailImage" class="img-fluid rounded-4 shadow-lg w-100"
+                             style="max-height: 550px; object-fit: cover;" alt="@Model.Title">
+                    </div>
+                
+                    <div class="description-section">
+                        <h2 class="h4 text-info mb-3">About this experience</h2>
+                        <p class="text-white-50 fs-5" style="line-height: 1.8;">
+                            @Model.Description
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="p-4 rounded-4 shadow" style="background-color: #252844; border: 1px solid rgba(255,255,255,0.1);">
+                        <h3 class="h5 mb-4 fw-bold">Select Date & Travelers</h3>
+                    
+                        @if (isUserLogged)
+                        {
+                            <form asp-controller="Bookings" asp-action="AddToCart" method="post">
+                                <input type="hidden" name="destinationId" value="@Model.Id" />
+                        
+                                <div class="mb-4">
+                                    <label class="small text-white-50 mb-2">Number of Guests</label>
+                                    <input type="number" name="quantity" id="guestQty"
+                                           class="form-control bg-dark text-white border-0 py-3 rounded-3"
+                                           value="1" min="1" style="background-color: #1a1c2e !important;">
+                                </div>
+
+                                <div class="price-breakdown p-3 rounded-3 mb-4" style="background: rgba(255,255,255,0.03);">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <span class="text-white-50 small">Price per guest</span>
+                                        <span class="text-white">€@Model.PricePerPerson</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center border-top border-secondary pt-2 mt-2">
+                                        <span class="fw-bold">Total Price</span>
+                                        <span class="h3 m-0 text-info fw-bold">€<span id="totalVal">@Model.PricePerPerson</span></span>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary w-100 py-3 rounded-3 fw-bold shadow-lg"
+                                        style="background: linear-gradient(90deg, #7c4dff, #a855f7); border: none; transition: transform 0.2s;">
+                                    RESERVE NOW
+                                </button>
+                            </form>
+                        }
+                        else
+                        {
+                            <div class="mb-4">
+                                <label class="small text-white-50 mb-2">Number of Guests</label>
+                                <input type="number" id="guestQtyGuest" class="form-control bg-dark text-white border-0 py-3 rounded-3"
+                                       value="1" min="1" style="background-color: #1a1c2e !important;">
+                            </div>
+
+                            <div class="price-breakdown p-3 rounded-3 mb-4" style="background: rgba(255,255,255,0.03);">
+                                <div class="d-flex justify-content-between align-items-center border-top border-secondary pt-2 mt-2">
+                                    <span class="fw-bold">Total Price</span>
+                                    <span class="h3 m-0 text-info fw-bold">€<span id="totalValGuest">@Model.PricePerPerson</span></span>
+                                </div>
+                            </div>
+
+                            <a asp-controller="Users" asp-action="Login"
+                                   class="btn btn-primary w-100 py-3 rounded-3 fw-bold text-center text-decoration-none d-block shadow-lg"
+                                   style="background: linear-gradient(90deg, #7c4dff, #a855f7); border: none;">
+                                LOGIN TO RESERVE
+                            </a>
+                            <p class="text-center text-warning small mt-3 mb-0">Please sign in to continue</p>
+                        }
+                        
+                        <p class="text-center text-white-50 small mt-3 mb-0" style="font-size: 0.75rem;">You won't be charged yet</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const pricePerPerson = @Model.PricePerPerson.ToString().Replace(",", ".");
+        const qtyInput = document.getElementById('guestQty') || document.getElementById('guestQtyGuest');
+        const totalDisplay = document.getElementById('totalVal') || document.getElementById('totalValGuest');
+
+        if(qtyInput) {
+            qtyInput.addEventListener('input', function() {
+                const total = (pricePerPerson * this.value).toFixed(2);
+                totalDisplay.innerText = total;
+            });
+        }
+    </script>
+}

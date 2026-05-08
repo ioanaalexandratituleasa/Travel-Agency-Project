@@ -1,0 +1,131 @@
+﻿@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+
+@{
+    bool isUserLogged = HttpContextAccessor.HttpContext.Session.GetString("IsLoggedIn") == "true";
+    string userName = HttpContextAccessor.HttpContext.Session.GetString("UserEmail") ?? "Traveler";
+    string userEmail = HttpContextAccessor.HttpContext.Session.GetString("UserEmail") ?? "no-email@test.com";
+}
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Agency</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm border-bottom mb-3" style="background-color: #1a1c2e;">
+            <div class="container-fluid">
+                <a class="navbar-brand text-white fw-bold" asp-controller="Home" asp-action="Index">Travel Agency</a>
+                
+                <div class="d-flex align-items-center ms-auto">
+                    @if (isUserLogged)
+                    {
+                        <div class="d-flex align-items-center position-relative" id="userProfileArea">
+                            <a class="text-white me-3 text-decoration-none" asp-controller="Bookings" asp-action="MyCart">
+                                <i class="fa-solid fa-cart-shopping fs-5"></i>
+                            </a>
+
+                            <div class="profile-circle" onclick="toggleAccountMenu(event)"
+                                 style="cursor: pointer; background-color: #a855f7; width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                <i class="fa-solid fa-user text-white"></i>
+                            </div>
+
+                            <div class="profile-dropdown" id="accountPopup" style="display: none; position: absolute; right: 0; top: 45px; background: #252844; border: 1px solid rgba(255,255,255,0.1); min-width: 200px; border-radius: 12px; padding: 15px; z-index: 1000;">
+                                <div class="pb-2 mb-2 border-bottom border-secondary">
+                                    <p class="m-0 fw-bold small text-white">@userName</p>
+                                    <p class="m-0 text-white-50" style="font-size: 0.75rem;">@userEmail</p>
+                                </div>
+                
+                                <a asp-controller="Bookings" asp-action="MyPurchases" class="d-block text-white text-decoration-none small py-1">
+                                    <i class="fa-solid fa-suitcase me-2" style="color: #a855f7;"></i> My Bookings
+                                </a>
+                                <a asp-controller="Users" asp-action="Settings" class="d-block text-white text-decoration-none small py-1">
+                                    <i class="fa-solid fa-gear me-2" style="color: #a855f7;"></i> Settings
+                                </a>
+                
+                                <hr class="my-2 border-secondary">
+                                <a asp-controller="Users" asp-action="Logout" class="d-block text-danger text-decoration-none small py-1">
+                                    <i class="fa-solid fa-right-from-bracket me-2"></i> Log Out
+                                </a>
+                            </div>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="auth-nav-navbar">
+                            <a asp-controller="Users" asp-action="Login" class="btn-login-nav me-2">Login</a>
+                            <a asp-controller="Users" asp-action="SignUp" class="btn-signup-nav">SignUp</a>
+                        </div>
+                    }
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+    <div class="modal fade" id="loginPromptModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg" style="border-radius: 15px; background-color: #252844; color: white;">
+                <div class="modal-header bg-primary text-white" style="border-radius: 15px 15px 0 0; border: none;">
+                    <h5 class="modal-title" id="loginModalLabel"><i class="fa-solid fa-circle-user me-2"></i> My Account</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center py-4">
+                    <i class="fa-solid fa-cart-arrow-down mb-3 text-muted" style="font-size: 3rem; opacity: 0.3;"></i>
+                    <h4>Authentication Required</h4>
+                    <p class="text-white-50">You must be logged in to view your shopping cart and bookings.</p>
+                </div>
+                <div class="modal-footer d-flex justify-content-center border-0">
+                    <a asp-controller="Users" asp-action="Login" class="btn btn-primary px-5 shadow-sm" style="border-radius: 25px;">Login Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer mt-auto py-3 bg-dark">
+        <div class="container text-center">
+            <div class="test-controls p-2" style="border: 1px dashed #555; display: inline-block; border-radius: 10px;">
+                <span class="text-white-50 small me-2">Reviewer Tools:</span>
+                <a asp-controller="Users" asp-action="ForceLogin" class="btn btn-sm btn-outline-success">Simulează LOGAT</a>
+                <a asp-controller="Users" asp-action="ForceLogout" class="btn btn-sm btn-outline-danger">Simulează NELOGAT</a>
+            </div>
+        
+            <p class="text-muted mb-0 mt-2">&copy; 2026 - Travel Agency</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function toggleAccountMenu(event) {
+        event.stopPropagation();
+        var popup = document.getElementById("accountPopup");
+        if (popup) {
+        popup.style.display = (popup.style.display === "block") ? "none" : "block";
+        }
+        }
+
+        window.onclick = function(event) {
+        var popup = document.getElementById("accountPopup");
+        if (popup && popup.style.display === "block") {
+        if (!event.target.closest('#userProfileArea')) {
+        popup.style.display = "none";
+        }
+        }
+        }
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

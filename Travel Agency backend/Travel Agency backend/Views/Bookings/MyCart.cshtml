@@ -1,0 +1,60 @@
+﻿@model IEnumerable<Travel_Agency_backend.Models.Booking>
+
+<div class="container mt-5 text-white">
+    <h2>Your Cart</h2>
+    <hr class="border-secondary" />
+
+    @if (Model == null || !Model.Any())
+    {
+        <div class="text-center py-5">
+            <div class="mb-3">
+                <i class="bi bi-cart-x" style="font-size: 4rem; color: #ccc;"></i>
+            </div>
+            <h3>Your cart is empty</h3>
+            <p class="text-muted">It looks like you haven't added any destinations yet.</p>
+            <a href="@Url.Action("Catalog", "Destinations")" class="btn btn-primary mt-3">
+                Explore Destinations
+            </a>
+        </div>
+    }
+    else
+    {
+
+        <table class="table table-hover table-dark align-middle">
+            <thead>
+                <tr>
+                    <th>Destination</th>
+                    <th>Guests</th>
+                    <th>Total Price</th>
+                    <th class="text-center">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.Destination?.Title</td>
+                        <td>@item.NumberOfGuests</td>
+                        <td class="text-info fw-bold">@item.TotalPrice €</td>
+                        <td>
+                            <div class="d-flex justify-content-center gap-2">
+                                <a asp-action="Details" asp-route-id="@item.ID"
+                                       class="btn btn-primary btn-sm px-4 fw-bold text-white">
+                                    BOOK NOW
+                                </a>
+
+                                <form asp-action="RemoveFromCart" asp-route-id="@item.ID" method="post" class="m-0">
+                                    <button type="submit" class="btn btn-outline-danger btn-sm">Remove</button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <div class="text-end mt-4 p-3 rounded" style="background: rgba(255,255,255,0.05);">
+            <h5 class="m-0">Total Cart Value: <span class="text-success">@Model.Sum(x => x.TotalPrice) €</span></h5>
+        </div>
+    }
+</div>

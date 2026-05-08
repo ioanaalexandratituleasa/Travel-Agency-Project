@@ -1,0 +1,89 @@
+﻿@model Travel_Agency_backend.Models.Booking
+
+@{
+    ViewData["Title"] = "Bookin Details";
+}
+
+<div class="container mt-5 pt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="glass-card p-4">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="qa-title m-0">Booking Confirmation</h2>
+                    <span class="badge bg-purple p-2 px-3">Status: Confirmed</span>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="p-3 rounded-3" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(163, 99, 217, 0.2);">
+                            <label class="text-white-50 small d-block mb-1">Destination</label>
+                            <h4 class="text-white">@Model.Destination.Title</h4>
+                            
+                            <hr class="border-secondary my-3">
+                            
+                            <div class="mb-3">
+                                <label class="text-white-50 small d-block mb-1">Traveler Email</label>
+                                <span class="text-white">@Model.User.Email</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="p-3 rounded-3" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(163, 99, 217, 0.2);">
+                            <div class="row">
+                                <div class="col-6 mb-3">
+                                    <label class="text-white-50 small d-block mb-1">Travel Date</label>
+    
+                                    <form asp-action="UpdateTravelDate" method="post" class="d-flex align-items-center gap-2">
+                                        <input type="hidden" name="bookingId" value="@Model.ID" />
+        
+                                        <input type="date" name="newDate"
+                                               value="@(Model.TravelDate > DateTime.MinValue ? Model.TravelDate.ToString("yyyy-MM-dd") : DateTime.Now.ToString("yyyy-MM-dd"))"
+        
+                                               min="@DateTime.Now.ToString("yyyy-MM-dd")"
+                                               class="form-control form-control-sm bg-transparent text-white border-secondary fw-bold"
+                                               style="width: auto; cursor: pointer; border-style: dashed;"
+                                               onchange="this.form.submit()" />
+        
+                                        <button type="submit" class="btn btn-link p-0 text-white-50">
+                                            <i class="fa-solid fa-check-double small"></i>
+                                        </button>
+                                    </form>
+                                </div>
+                                <div class="col-6 mb-3">
+                                    <label class="text-white-50 small d-block mb-1">Guests</label>
+                                    <span class="text-white fw-bold">@Model.NumberOfGuests People</span>
+                                </div>
+                                <div class="col-12">
+                                    <label class="text-white-50 small d-block mb-1">Booked On</label>
+                                    <span class="text-white-50">@Model.BookingDate.ToString("f")</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 mt-4">
+                        <div class="d-flex justify-content-between align-items-center p-4 rounded-4" style="background: linear-gradient(90deg, rgba(163, 99, 217, 0.1), rgba(0, 212, 255, 0.05)); border: 1px solid rgba(163, 99, 217, 0.3);">
+                            <div>
+                                <h5 class="text-white m-0">Total Amount Paid</h5>
+                                <p class="text-white-50 small m-0">Tax included</p>
+                            </div>
+                            <h2 class="price-tag m-0" style="color: #00d4ff;">€@Model.TotalPrice</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-flex gap-3 mt-5">
+                    <form asp-controller="Bookings" asp-action="ConfirmPayment" method="post" class="flex-grow-1">
+                        <input type="hidden" name="bookingId" value="@Model.ID" />
+                        <button type="submit" class="btn-auth w-100 text-center border-0" style="cursor:pointer">
+                            <i class="fa-solid fa-credit-card me-2"></i> Pay Now
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    

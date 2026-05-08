@@ -1,0 +1,258 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Santorini";
+}
+<form asp-controller="Destinations" asp-action="Explore" method="get">
+    <div class="search-bar-unified">
+        <div class="input-item">
+            <span class="icon"></span>
+            <input type="text" name="search" placeholder="Where are you going?">
+        </div>
+
+        <button type="submit" class="search-button">Explore Now</button>
+    </div>
+</form>
+
+<section class="hero-santorini">
+    <div class="hero-overlay">
+        <h1>Discover the Magic of Santorini</h1>
+        <p>Your dream escape awaits.</p>
+        <button id="explore-button" class="arrow-button">
+            <i class="fa-solid fa-chevron-down"></i>
+        </button>
+    </div>
+</section>
+
+<section id="hidden-santorini-content" class="hidden-content">
+    <div class="content-wrapper">
+        <div class="image-gallery-fade">
+            <img src="/images/Santorini2.jpg" alt="Santorini View 1">
+            <img src="/images/Santorini3.jpg" alt="Santorini View 2">
+            <img src="/images/Santorini4.jpg" alt="Santorini View 3">
+            <img src="/images/Santorini5.jpg" alt="Santorini View 3">
+        </div>
+        <div class="description-fade">
+            <h3>Escape to the Blue: Your Santorini Adventure Starts Now</h3>
+            <p>Get your camera ready and channel your inner explorer! From the viral sunsets of Oia to the dramatic black sand volcanic beaches, Santorini is a visual masterpiece you must experience at least once in a lifetime. Explore the ancient ruins of Akrotiri, sail across turquoise waters, or lose yourself in the vibrant energy of Fira. Luxury, adrenaline, and breathtaking landscapes—all in one place. Are you ready to write the next chapter of your travel memories?</p>
+        </div>
+    </div>
+</section>
+
+<section class="packages-container">
+    <h2 class="section-title">Exclusive Santorini Packages</h2>
+    
+    <div class="packages-grid">
+        <div class="package-card">
+            <div class="package-image">
+                <img src="/images/Santorini7.jpg" alt="Luxury Stay">
+                <div class="package-tag">Top Rated</div>
+            </div>
+            <div class="package-info">
+                <h3>Luxury Caldera Retreat</h3>
+                <p>5 Nights in a private villa with infinity pool & breakfast.</p>
+                <div class="package-footer">
+                    <span class="price"><strong>€899</strong></span>
+                    <a asp-controller="Destinations"
+                           asp-action="Details"
+                           asp-route-id="19"
+                           class="see-more-btn">
+                        Details
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="package-card">
+            <div class="package-image">
+                <img src="/images/Santorini8.jpg" alt="Wine Tour">
+            </div>
+            <div class="package-info">
+                <h3>Wine & Sunset Sailing</h3>
+                <p>Full day yacht tour with local wine tasting and dinner.</p>
+                <div class="package-footer">
+                    <span class="price"> <strong>€250</strong></span>
+                    <a asp-controller="Destinations"
+                           asp-action="Details"
+                           asp-route-id="20"
+                           class="see-more-btn">
+                        Details
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="packages-section">
+    <h2 class="section-title">More Adventures in Santorini</h2>
+    
+    <div class="carousel-container">
+        <button class="nav-btn prev-btn" id="prevBtn" style="display: none;">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="packages-wrapper" id="packagesWrapper">
+            <div class="package-card">
+                <div class="package-image"><img src="/images/Santorinicruise.jpg"></div>
+                <div class="package-info">
+                    <h3>Volcanic Blue Explorer</h3>
+                    <p>Catamaran cruise to the Hot Springs and Red Beach.</p>
+                    <div class="package-footer"><span>€180</span>
+                        <a asp-controller="Destinations"
+                               asp-action="Details"
+                               asp-route-id="21"
+                               class="see-more-btn">
+                            Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <div class="package-image"><img src="/images/SantoriniAkrotiri.jpg"></div>
+                <div class="package-info">
+                    <h3>Akrotiri History Walk</h3>
+                    <p>Guided tour through the prehistoric city ruins.</p>
+                    <div class="package-footer"><span>€120</span>
+                        <a asp-controller="Destinations"
+                               asp-action="Details"
+                               asp-route-id="22"
+                               class="see-more-btn">
+                            Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <div class="package-image"><img src="/images/Santoriniclub.jpg"></div>
+                <div class="package-info">
+                    <h3>Thira Nightlife VIP</h3>
+                    <p>Exclusive access to the best clubs with private table.</p>
+                    <div class="package-footer"><span>€350</span>
+                        <a asp-controller="Destinations"
+                               asp-action="Details"
+                               asp-route-id="23"
+                               class="see-more-btn">
+                            Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <div class="package-image"><img src="/images/Santorinifood.jpg"></div>
+                <div class="package-info">
+                    <h3>Traditional Oia Cooking</h3>
+                    <p>Learn to cook traditional dishes in a local's home.</p>
+                    <div class="package-footer"><span>€95</span>
+                        <a asp-controller="Destinations"
+                               asp-action="Details"
+                               asp-route-id="24"
+                               class="see-more-btn">
+                            Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        
+    </div>
+</section>
+
+<section class="premium-qa-section">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="qa-header">
+        <span class="gold-tag">Expert Concierge</span>
+        <h2 class="qa-title">Traveler Intelligence</h2>
+        <p class="qa-subtitle">Everything you need to know before your Santorini escape.</p>
+    </div>
+
+    <div class="qa-grid">
+        <div class="qa-list" id="faqList">
+            <div class="qa-card-premium">
+                <div class="qa-icon"><i class="fa-solid fa-star"></i></div>
+                <div class="qa-content">
+                    <h4>What is the best month to visit?</h4>
+                    <p>September offers the perfect balance: the Aegean heat remains, but the summer crowds have dissipated.</p>
+                </div>
+            </div>
+            <div class="qa-card-premium">
+                <div class="qa-icon"><i class="fa-solid fa-wallet"></i></div>
+                <div class="qa-content">
+                    <h4>Are the packages available for solo travelers?</h4>
+                    <p>Absolutely. We curate specific solo-friendly villas in Imerovigli with dedicated concierge support.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="qa-form-container">
+            <div class="glass-form">
+                <h3>Direct Inquiry</h3>
+                <p>Can't find an answer? Ask our experts.</p>
+                <div class="input-luxury-group">
+                    <textarea id="userQuestion" placeholder="Your question..." rows="3"></textarea>
+                    <a href="LogIn-page.html">
+                        <button onclick="addQuestion()" class="btn-glow">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-content">
+        <span class="contact-label">Contact:</span>
+        <a href="mailto:contact@adventure.com" class="footer-link">contact@adventure.com</a>
+        <span class="separator">|</span>
+        <a href="07xx xxx xxx" class="footer-link">07xx xxx xxx</a>
+    </div>
+
+</footer>
+
+<script>
+        document.getElementById('explore-button').addEventListener('click', function() {
+            const hiddenContent = document.getElementById('hidden-santorini-content');
+            this.querySelector('i').classList.toggle('fa-chevron-up'); 
+            this.querySelector('i').classList.toggle('fa-chevron-down'); 
+
+            hiddenContent.classList.toggle('active');
+
+            if (hiddenContent.classList.contains('active')) {
+                setTimeout(() => {
+                    hiddenContent.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 700);
+            }
+        });
+
+       const wrapper = document.getElementById('packagesWrapper');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const scrollAmount = 350;
+
+    nextBtn.addEventListener('click', () => {
+        wrapper.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+        prevBtn.style.display = 'flex';
+    });
+
+    prevBtn.addEventListener('click', () => {
+        wrapper.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+        setTimeout(() => {
+            if (wrapper.scrollLeft <= 10) {
+                prevBtn.style.display = 'none';
+            }
+        }, 500);
+    });
+</script>

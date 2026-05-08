@@ -1,0 +1,258 @@
+﻿
+@{
+    ViewData["Title"] = "London";
+}
+<form asp-controller="Destinations" asp-action="Explore" method="get">
+    <div class="search-bar-unified">
+        <div class="input-item">
+            <span class="icon"></span>
+            <input type="text" name="search" placeholder="Where are you going?">
+        </div>
+
+        <button type="submit" class="search-button">Explore Now</button>
+    </div>
+</form>
+    <section class="hero-london">
+        <div class="hero-overlay">
+            <h1>Experience the Heritage of London</h1>
+            <p>Where royal tradition meets modern soul.</p>
+            <button id="explore-button" class="arrow-button">
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+        </div>
+    </section>
+
+    <section id="hidden-santorini-content" class="hidden-content">
+        <div class="content-wrapper">
+            <div class="image-gallery-fade">
+                <img src="/images/London2.jpg" alt="London View 1">
+                <img src="/images/London3.jpg" alt="London View 2">
+                <img src="/images/London4.jpg" alt="London View 3">
+                <img src="/images/London5.jpg" alt="London View 3">
+            </div>
+            <div class="description-fade">
+                <h3>The Heart of Heritage: Your London Story Begins Now</h3>
+                <p>Get your coat ready and embrace the spirit of a true Londoner! From the iconic chimes of Big Ben to the neon pulse of Piccadilly Circus, London is a living masterpiece where history meets the cutting edge. Wander through the royal halls of Westminster, cruise along the historic River Thames, or find your sanctuary in the sprawling greenery of Hyde Park. Tradition, world-class culture, and an skyline that tells a thousand years of stories—all in one city. Are you ready to write your next royal chapter?</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="packages-container">
+        <h2 class="section-title">Exclusive London Packages</h2>
+    
+        <div class="packages-grid">
+            <div class="package-card">
+                <div class="package-image">
+                    <img src="/images/London7.jpg" alt="Luxury Stay">
+                    <div class="package-tag">Top Rated</div>
+                </div>
+                <div class="package-info">
+                    <h3>Royal Heritage Retreat</h3>
+                    <p>4 Nights in a luxury hotel near Buckingham Palace with private guided tour of the Tower of London.</p>
+                    <div class="package-footer">
+                        <span class="price"><strong>€750</strong></span>
+                    <a asp-controller="Destinations"
+                           asp-action="Details"
+                           asp-route-id="12"
+                           class="see-more-btn">
+                        Details
+                    </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <div class="package-image">
+                    <img src="/images/London8.jpg" alt="Wine Tour">
+                </div>
+                <div class="package-info">
+                    <h3>Thames Skyline Dinner</h3>
+                    <p>Romantic evening yacht cruise with a 5-course gourmet dinner and live jazz music.</p>
+                    <div class="package-footer">
+                        <span class="price"><strong>€185</strong></span>
+                    <a asp-controller="Destinations"
+                           asp-action="Details"
+                           asp-route-id="13"
+                           class="see-more-btn">
+                        Details
+                    </a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="packages-section">
+        <h2 class="section-title">More Adventures in London</h2>
+    
+        <div class="carousel-container">
+            <button class="nav-btn prev-btn" id="prevBtn" style="display: none;">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <div class="packages-wrapper" id="packagesWrapper">
+                <div class="package-card">
+                    <div class="package-image"><img src="/images/London eye.jpg"></div>
+                    <div class="package-info">
+                        <h3>London Eye Private Capsule</h3>
+                        <p>Take your escape to new heights with a 360-degree champagne experience over the city skyline.</p>
+                        <div class="package-footer"><span>€55</span>
+                            <a asp-controller="Destinations"
+                                   asp-action="Details"
+                                   asp-route-id="14"
+                                   class="see-more-btn">
+                                Details
+                            </a></div>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image"><img src="/images/London MS.jpg"></div>
+                    <div class="package-info">
+                        <h3>Madame Tussauds</h3>
+                        <p>Walk the red carpet and meet your favorite icons in an immersive, skip-the-line waxwork experience.</p>
+                        <div class="package-footer"><span>€45</span>
+                        <a asp-controller="Destinations"
+                               asp-action="Details"
+                               asp-route-id="15"
+                               class="see-more-btn">
+                            Details
+                        </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image"><img src="/images/LondonDungeon.jpg"></div>
+                    <div class="package-info">
+                        <h3>The London Dungeon Adventure</h3>
+                        <p>A thrilling journey through London's darkest history with live actors and underground rides.</p>
+                        <div class="package-footer"><span>€35</span>
+                        <a asp-controller="Destinations"
+                               asp-action="Details"
+                               asp-route-id="16"
+                               class="see-more-btn">
+                            Details
+                        </a>
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image"><img src="/images/LondonSoho.jpg"></div>
+                    <div class="package-info">
+                        <h3>Soho Secret Bars</h3>
+                        <p>A guided evening crawl through the hidden speakeasies and legendary jazz clubs of Soho.</p>
+                        <div class="package-footer"><span>€110</span>
+                        <a asp-controller="Destinations"
+                               asp-action="Details"
+                               asp-route-id="17"
+                               class="see-more-btn">
+                            Details
+                        </a>
+                        
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image"><img src="/images/LondonW.jpg"></div>
+                    <div class="package-info">
+                        <h3>Westminster Abbey Explorer</h3>
+                        <p>Discover the royal church where history is made, from coronations to royal weddings.</p>
+                        <div class="package-footer"><span>€30</span>
+                           <a asp-controller="Destinations" 
+                                asp-action="Details" 
+                                asp-route-id="18" 
+                                class="see-more-btn" >
+                                Details
+                           </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="nav-btn next-btn" id="nextBtn">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+        
+        </div>
+    </section>
+
+    <section class="premium-qa-section">
+        <div class="bg-orb orb-1"></div>
+        <div class="bg-orb orb-2"></div>
+        <div class="qa-header">
+            <span class="gold-tag">Expert Concierge</span>
+            <h2 class="qa-title">Traveler Intelligence</h2>
+            <p class="qa-subtitle">Everything you need to know before your London escape.</p>
+        </div>
+
+        <div class="qa-grid">
+            <div class="qa-list" id="faqList">
+                <div class="qa-card-premium">
+                    <div class="qa-icon"><i class="fa-solid fa-star"></i></div>
+                    <div class="qa-content">
+                        <h4>What is the best month to visit?</h4>
+                        <p>May and September are ideal for sightseeing without the crowds, while December is perfect if you want to experience the magical Christmas lights.</p>
+                    </div>
+                </div>
+                <div class="qa-card-premium">
+                    <div class="qa-icon"><i class="fa-solid fa-wallet"></i></div>
+                    <div class="qa-content">
+                        <h4>Are the packages available for solo travelers?</h4>
+                        <p>Absolutely.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="qa-form-container">
+                <div class="glass-form">
+                    <h3>Direct Inquiry</h3>
+                    <p>Can't find an answer? Ask our experts.</p>
+                    <div class="input-luxury-group">
+                        <textarea id="userQuestion" placeholder="Your question..." rows="3"></textarea>
+                        <button onclick="addQuestion()" class="btn-glow">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+    document.getElementById('explore-button').addEventListener('click', function() {
+        const hiddenContent = document.getElementById('hidden-santorini-content');
+        this.querySelector('i').classList.toggle('fa-chevron-up');
+        this.querySelector('i').classList.toggle('fa-chevron-down');
+
+        hiddenContent.classList.toggle('active');
+        if (hiddenContent.classList.contains('active')) {
+            setTimeout(() => {
+                hiddenContent.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 700);
+        }
+    });
+        const wrapper = document.getElementById('packagesWrapper');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+
+        const scrollAmount = 350;
+
+        nextBtn.addEventListener('click', () => {
+            wrapper.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+            prevBtn.style.display = 'flex';
+        });
+
+        prevBtn.addEventListener('click', () => {
+            wrapper.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+            setTimeout(() => {
+                if (wrapper.scrollLeft <= 10) {
+                    prevBtn.style.display = 'none';
+                }
+            }, 500);
+        });
+    </script>
